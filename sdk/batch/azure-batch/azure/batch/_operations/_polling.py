@@ -86,9 +86,9 @@ class DeleteJobPollingMethod(PollingMethod):
         The polling should call the status monitor, evaluate and set the current status,
         insert delay between polls, and continue polling until a terminal state is reached.
         """
-        while not self._finished:
+        while not self.finished():
             self.update_status()
-            if not self._finished:
+            if not self.finished():
                 # add a delay if not done
                 time.sleep(self._polling_interval)
 
@@ -186,9 +186,9 @@ class DisableJobPollingMethod(PollingMethod):
         The polling should call the status monitor, evaluate and set the current status,
         insert delay between polls, and continue polling until a terminal state is reached.
         """
-        while not self._finished:
+        while not self.finished():
             self.update_status()
-            if not self._finished:
+            if not self.finished():
                 # add a delay if not done
                 time.sleep(self._polling_interval)
 
@@ -283,9 +283,9 @@ class EnableJobPollingMethod(PollingMethod):
         The polling should call the status monitor, evaluate and set the current status,
         insert delay between polls, and continue polling until a terminal state is reached.
         """
-        while not self._finished:
+        while not self.finished():
             self.update_status()
-            if not self._finished:
+            if not self.finished():
                 # add a delay if not done
                 time.sleep(self._polling_interval)
 
@@ -381,9 +381,9 @@ class DeleteJobSchedulePollingMethod(PollingMethod):
         The polling should call the status monitor, evaluate and set the current status,
         insert delay between polls, and continue polling until a terminal state is reached.
         """
-        while not self._finished:
+        while not self.finished():
             self.update_status()
-            if not self._finished:
+            if not self.finished():
                 # add a delay if not done
                 time.sleep(self._polling_interval)
 
@@ -477,9 +477,9 @@ class DeletePoolPollingMethod(PollingMethod):
         The polling should call the status monitor, evaluate and set the current status,
         insert delay between polls, and continue polling until a terminal state is reached.
         """
-        while not self._finished:
+        while not self.finished():
             self.update_status()
-            if not self._finished:
+            if not self.finished():
                 # add a delay if not done
                 time.sleep(self._polling_interval)
 
@@ -575,9 +575,9 @@ class DeleteCertificatePollingMethod(PollingMethod):
         The polling should call the status monitor, evaluate and set the current status,
         insert delay between polls, and continue polling until a terminal state is reached.
         """
-        while not self._finished:
+        while not self.finished():
             self.update_status()
-            if not self._finished:
+            if not self.finished():
                 # add a delay if not done
                 time.sleep(self._polling_interval)
 
@@ -673,9 +673,9 @@ class DeallocateNodePollingMethod(PollingMethod):
         The polling should call the status monitor, evaluate and set the current status,
         insert delay between polls, and continue polling until a terminal state is reached.
         """
-        while not self._finished:
+        while not self.finished():
             self.update_status()
-            if not self._finished:
+            if not self.finished():
                 # add a delay if not done
                 time.sleep(self._polling_interval)
 
@@ -772,9 +772,9 @@ class RebootNodePollingMethod(PollingMethod):
         The polling should call the status monitor, evaluate and set the current status,
         insert delay between polls, and continue polling until a terminal state is reached.
         """
-        while not self._finished:
+        while not self.finished():
             self.update_status()
-            if not self._finished:
+            if not self.finished():
                 # add a delay if not done
                 time.sleep(self._polling_interval)
 
@@ -870,9 +870,9 @@ class ReimageNodePollingMethod(PollingMethod):
         The polling should call the status monitor, evaluate and set the current status,
         insert delay between polls, and continue polling until a terminal state is reached.
         """
-        while not self._finished:
+        while not self.finished():
             self.update_status()
-            if not self._finished:
+            if not self.finished():
                 # add a delay if not done
                 time.sleep(self._polling_interval)
 
@@ -967,9 +967,9 @@ class RemoveNodePollingMethod(PollingMethod):
         The polling should call the status monitor, evaluate and set the current status,
         insert delay between polls, and continue polling until a terminal state is reached.
         """
-        while not self._finished:
+        while not self.finished():
             self.update_status()
-            if not self._finished:
+            if not self.finished():
                 # add a delay if not done
                 time.sleep(self._polling_interval)
 
@@ -1065,9 +1065,9 @@ class ResizePoolPollingMethod(PollingMethod):
         The polling should call the status monitor, evaluate and set the current status,
         insert delay between polls, and continue polling until a terminal state is reached.
         """
-        while not self._finished:
+        while not self.finished():
             self.update_status()
-            if not self._finished:
+            if not self.finished():
                 # add a delay if not done
                 time.sleep(self._polling_interval)
 
@@ -1164,9 +1164,9 @@ class StartNodePollingMethod(PollingMethod):
         The polling should call the status monitor, evaluate and set the current status,
         insert delay between polls, and continue polling until a terminal state is reached.
         """
-        while not self._finished:
+        while not self.finished():
             self.update_status()
-            if not self._finished:
+            if not self.finished():
                 # add a delay if not done
                 time.sleep(self._polling_interval)
 
@@ -1261,9 +1261,9 @@ class StopPoolResizePollingMethod(PollingMethod):
         The polling should call the status monitor, evaluate and set the current status,
         insert delay between polls, and continue polling until a terminal state is reached.
         """
-        while not self._finished:
+        while not self.finished():
             self.update_status()
-            if not self._finished:
+            if not self.finished():
                 # add a delay if not done
                 time.sleep(self._polling_interval)
 
@@ -1359,9 +1359,9 @@ class TerminateJobPollingMethod(PollingMethod):
         The polling should call the status monitor, evaluate and set the current status,
         insert delay between polls, and continue polling until a terminal state is reached.
         """
-        while not self._finished:
+        while not self.finished():
             self.update_status()
-            if not self._finished:
+            if not self.finished():
                 # add a delay if not done
                 time.sleep(self._polling_interval)
 
@@ -1456,9 +1456,9 @@ class TerminateJobSchedulePollingMethod(PollingMethod):
         The polling should call the status monitor, evaluate and set the current status,
         insert delay between polls, and continue polling until a terminal state is reached.
         """
-        while not self._finished:
+        while not self.finished():
             self.update_status()
-            if not self._finished:
+            if not self.finished():
                 # add a delay if not done
                 time.sleep(self._polling_interval)
 
